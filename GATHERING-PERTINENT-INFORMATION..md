@@ -59,3 +59,10 @@ It allows visually-impaired people to read and write using touch instead of visi
 |5|Potentiometer 10K|It is a three terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider.It is commonly used to control electrical devices such as volume controls on audio equipment.It can be used as position transducers for example, joystick.Its principle is "Fall of potential across any portion of the wire is directly propotional to the wire is directly propotional to the length of that portion provide the wire is of uniform cross section and a constsant current is flowing through it.|![](https://tse1.mm.bing.net/th?id=OIP.zCEU739CtacKmMPmu8QngQHaH2&pid=15.1&P=0&w=300&h=300)|
 |6|Stepper motor 28BYJ48|It is a brushess DC electric motor that divides a full rotation into a number of equal steps.It operates on the ractions between the permanent magnets forming rator and field created by 4 electro magnets forming the stator.They are used in linear actuators,linear statges,rotations stages,mirror mounts and goniometer.|![](http://cdn.instructables.com/FRW/XF7G/HMMF4YR8/FRWXF7GHMMF4YR8.MEDIUM.jpg)|
 |7|12V 12A adapter|It is a device which is used to convert high AC voltages to low DC  voltage (220V to 12V Dc).|![](http://123order.nl/135-thickbox_default/adapter-12-volt.jpg)|
+## Reference links
+### 1.https://youtu.be/v1g8lJbK9u4: 
+###  An innovative product has been designed which will enable visually impaired person to read printed text. 
+### 2.https://youtu.be/Cs96dkFg2wA
+This video shows that we can use raspberry to build a translator which is translated from file text to braille.
+### 3.https://youtu.be/f04bcfMlAqI
+
