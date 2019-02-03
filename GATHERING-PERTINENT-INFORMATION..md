@@ -45,7 +45,7 @@
 # COMPONENTS REQUIRED FOR DESIGNING THE PRODUCT 
 |SL.NO|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|
 |-----|---------------------|--------------------------------------|
-|1||Arduino mega|Arduino consists of both a physical programmable circuit board and a piece of software or IDE tht runs on your computer ,used to write and upload computer code to the physical board|
+|1|Arduino mega|Arduino consists of both a physical programmable circuit board and a piece of software or IDE tht runs on your computer ,used to write and upload computer code to the physical board|
 |2|IR sensor|It is an electronic device ,that emits in order to sense some aspects of the sourrounding.when IR light falls on the resistences and there output voltages,change in propotion to the magnitude of the IR light received.|
 |3|DC motor|It converts electrical energy into mechanical energy.It consists of armature winding,permanent magnets,commutator,rotating shaft,brushes etc.The principle of working DC motor is "Whenever a current carrying conductor is placed in a magnetic field ,it experiences a mechanical forces.|
 |4|2 Channel Relay|It consists of 2 relay that are electrically isolated from the controlling input.The relay can be used to switch higher voltage and current loads than a micro controller can traditionally accomplished.It is powered from 5v and contains 2 channels,can be used as normally open(NO) or normally closed(NC).|
