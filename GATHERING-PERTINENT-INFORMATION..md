@@ -1,7 +1,14 @@
 # Braille Generator
+## Need statement :
 ### Having a refreshable braille generating machine will help blind people to access information easily. The machine is supposed to send data from smartphones.
-### Braille:Braille is a system of writing that uses patterns of raised dots to inscribe characters on paper. 
-### It therefore allows visually-impaired people to read and write using touch instead of vision
+
+## Introduction
+### Braille:Braille is a system of writing that uses patterns of raised dots to inscribe characters on paper.
+It allows visually-impaired people to read and write using touch instead of vision.
+
+## Benefits:
+### It enables blind people to learn and communicate more efficiently.
+### It also helps normal visioned to translate braille into normal text.
 
 ## Existing solutions
 
@@ -43,8 +50,8 @@
 ### The Mountbatten Brailler is an electronic machine used to type braille on braille paper. It uses the traditional "braille typewriter keyboard" of the Perkins Brailler with modern technology, giving it a number of additional features such as word processing, audio feedback and embossing. The machine was pioneered and developed at the United Kingdom's Royal National College for the Blind in Hereford by Ernest Bate.
 ### In addition to the traditional keyboard, the Mountbatten has several other features. These include memory which allows braille text files to be stored in much the same way as is done with a word processor, speech feedback allowing the user to listen to the text they have just typed or from files, and forward and back translation between text and braille. The Mountbatten can be connected to a printer allowing files to be printed as text, while a regular PC keyboard can be connected to the Mountbatten enabling text to be produced as contracted or uncontracted braille.
 # COMPONENTS REQUIRED FOR DESIGNING THE PRODUCT 
-|SL.NO|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|PICTURES|
-|-----|---------------------|--------------------------------------|--------|
+|SL.NO|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|
+|-----|---------------------|--------------------------------------|
 |1|Arduino mega|Arduino consists of both a physical programmable circuit board and a piece of software or IDE tht runs on your computer ,used to write and upload computer code to the physical board|
 |2|IR sensor|It is an electronic device ,that emits in order to sense some aspects of the sourrounding.when IR light falls on the resistences and there output voltages,change in propotion to the magnitude of the IR light received.|
 |3|DC motor|It converts electrical energy into mechanical energy.It consists of armature winding,permanent magnets,commutator,rotating shaft,brushes etc.The principle of working DC motor is "Whenever a current carrying conductor is placed in a magnetic field ,it experiences a mechanical forces.|
