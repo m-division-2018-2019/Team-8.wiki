@@ -66,5 +66,7 @@ It allows visually-impaired people to read and write using touch instead of visi
 This video shows that we can use raspberry to build a translator which is translated from file text to braille.
 ### 3.https://youtu.be/f04bcfMlAqI
 ### First webinar on the duxbury braille translator from duxbury systems.
+### 4.https://youtu.be/LuuZrzkpCSU
+### A demonstration of using duxbury braille translator and the romeo braille embosser to produce braille material that can be read by a blind.
 
 
