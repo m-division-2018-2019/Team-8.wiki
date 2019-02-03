@@ -4,7 +4,7 @@
 
 ## Introduction
 ### Braille:Braille is a system of writing that uses patterns of raised dots to inscribe characters on paper.
-It allows visually-impaired people to read and write using touch instead of vision.
+### It allows visually-impaired people to read and write using touch instead of vision.
 
 ## Benefits:
 ### It enables blind people to learn and communicate more efficiently.
