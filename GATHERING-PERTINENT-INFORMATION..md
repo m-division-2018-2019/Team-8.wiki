@@ -63,7 +63,7 @@ It allows visually-impaired people to read and write using touch instead of visi
 ### 1.https://youtu.be/v1g8lJbK9u4: 
 ###  An innovative product has been designed which will enable visually impaired person to read printed text. 
 ### 2.https://youtu.be/Cs96dkFg2wA
-This video shows that we can use raspberry to build a translator which is translated from file text to braille.
+### This video shows that we can use raspberry to build a translator which is translated from file text to braille.
 ### 3.https://youtu.be/f04bcfMlAqI
 ### First webinar on the duxbury braille translator from duxbury systems.
 ### 4.https://youtu.be/LuuZrzkpCSU
