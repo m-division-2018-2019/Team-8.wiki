@@ -1,12 +1,7 @@
-# BRAILLE GENERATOR
-## Need statement
+# Braille Generator
 ### Having a refreshable braille generating machine will help blind people to access information easily. The machine is supposed to send data from smartphones.
 ### Braille:Braille is a system of writing that uses patterns of raised dots to inscribe characters on paper. It
 ### therefore allows visually-impaired people to read and write using touch instead of vision
-## Benefits:
-### It enables blind people to learn and communicate more efficiently with the rest of the world.
-### Even the normal visioned people can easily communicate with visually impaired using braille translator.
-### These generators makes braille even more accessible and portable to its users.
 
 ## Existing solutions
 
@@ -47,4 +42,14 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mountbatten-Brailler.jpg/220px-Mountbatten-Brailler.jpg)
 ### The Mountbatten Brailler is an electronic machine used to type braille on braille paper. It uses the traditional "braille typewriter keyboard" of the Perkins Brailler with modern technology, giving it a number of additional features such as word processing, audio feedback and embossing. The machine was pioneered and developed at the United Kingdom's Royal National College for the Blind in Hereford by Ernest Bate.
 ### In addition to the traditional keyboard, the Mountbatten has several other features. These include memory which allows braille text files to be stored in much the same way as is done with a word processor, speech feedback allowing the user to listen to the text they have just typed or from files, and forward and back translation between text and braille. The Mountbatten can be connected to a printer allowing files to be printed as text, while a regular PC keyboard can be connected to the Mountbatten enabling text to be produced as contracted or uncontracted braille.
+# COMPONENTS REQUIRED FOR DESIGNING THE PRODUCT 
+|SL.NO|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|
+|-----|---------------------|--------------------------------------|
+|1||Arduino mega|Arduino consists of both a physical programmable circuit board and a piece of software or IDE tht runs on your computer ,used to write and upload computer code to the physical board|
+|2|IR sensor|It is an electronic device ,that emits in order to sense some aspects of the sourrounding.when IR light falls on the resistences and there output voltages,change in propotion to the magnitude of the IR light received.|
+|3|DC motor|It converts electrical energy into mechanical energy.It consists of armature winding,permanent magnets,commutator,rotating shaft,brushes etc.The principle of working DC motor is "Whenever a current carrying conductor is placed in a magnetic field ,it experiences a mechanical forces.|
+|4|2 Channel Relay|It consists of 2 relay that are electrically isolated from the controlling input.The relay can be used to switch higher voltage and current loads than a micro controller can traditionally accomplished.It is powered from 5v and contains 2 channels,can be used as normally open(NO) or normally closed(NC).|
+|5|Potentiometer 10K|It is a three terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider.It is commonly used to control electrical devices such as volume controls on audio equipment.It can be used as position transducers for example, joystick.Its principle is "Fall of potential across any portion of the wire is directly propotional to the wire is directly propotional to the length of that portion provide the wire is of uniform cross section and a constsant current is flowing through it.|
+|6|Stepper motor 28BYJ48|It is a brushess DC electric motor that divides a full rotation into a number of equal steps.It operates on the ractions between the permanent magnets forming rator and field created by 4 electro magnets forming the stator.They are used in linear actuators,linear statges,rotations stages,mirror mounts and goniometer.|
+|7|12V 12A adapter|It is a device which is used to convert high AC voltages to low DC  voltage (220V to 12V Dc).|
 
