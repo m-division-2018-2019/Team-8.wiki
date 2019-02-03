@@ -5,6 +5,7 @@
 ## Introduction
 ### Braille:Braille is a system of writing that uses patterns of raised dots to inscribe characters on paper.
 ### It allows visually-impaired people to read and write using touch instead of vision.
+### Braille,as a special written method of communication for the blind,has been globally accepted for years. With the development of electronic technology, Braille turned out to be well suited to computer aided production because of its coded forms. Software based text to braille translation has been proved to be a successful solution in Assistive Technology (AT).
 
 ## Benefits:
 ### It enables blind people to learn and communicate more efficiently.
