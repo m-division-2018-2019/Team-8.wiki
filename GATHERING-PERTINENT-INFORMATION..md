@@ -1,7 +1,7 @@
 # Braille Generator
 ### Having a refreshable braille generating machine will help blind people to access information easily. The machine is supposed to send data from smartphones.
-### Braille:Braille is a system of writing that uses patterns of raised dots to inscribe characters on paper. It
-### therefore allows visually-impaired people to read and write using touch instead of vision
+### Braille:Braille is a system of writing that uses patterns of raised dots to inscribe characters on paper. 
+### It therefore allows visually-impaired people to read and write using touch instead of vision
 
 ## Existing solutions
 
