@@ -25,7 +25,26 @@
 |5.|How can we make the device free from ambiguity?|To avoid the ambiguity the machine can be made to embose the numeric symbol after each digit|Function|
 |6.|Any messages must be conveyed if the machine unable to convert the given input text to braille?|An appropiate message can be included as a function for the machine to be more efficient.|Function|
 
-|Observation and from Lit survey|Requirements|
+|sl.no|Observation and from Lit survey|Requirements|
+|-|-|-|
+|1.|A braille generating device|A machine which is able to convert input text to output braille|
+|2.|Mobility of the machine is necessary factor since it helps the blind to carry the device easily|It must have light weight so that it can be portable|
+|3.|It must have a good durability of working peroid(at least 4-5 hours)|A efficient power supply is to be enabled or reserve battery can be used for this purpose|
+|4.| The device should not print the braille which has amiguity nature|An ambiguity can arise on the interpretation of the numbers with several digits.To avoid this the numeric symbol can be repeated with each digit.|
+|5.|The device must be able to sense the paper on which the braille has to be embossed.|Sensors must be included in the machine so that it can sense the presence of paper.|
+
+## Identification of clients objectives
+|sl.no|Objectives|
 |-|-|
-|1.|A text to braille converter|
+|1.|Mobility of the machine,it must be portable.|
+|2.|The machine should work efficiently in the given duration of time.|
+|3.|The machine should be provided with good electric power supply or reserve batteries for working.|
+|4.|The machine must have sensors so that papers on which the braille to be embossed can be sensed.|
+|5.|Unambiguity in the embossed braille .|
+
+## Pairwise comparison chart
+|objective|portable|workingperiod|sensorization|Unambiguity|
+|-|-|-|-|-|
+portable
+|-|
 
