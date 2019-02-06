@@ -43,8 +43,33 @@
 |5.|Unambiguity in the embossed braille .|
 
 ## Pairwise comparison chart
-|objective|portable|workingperiod|sensorization|Unambiguity|
-|-|-|-|-|-|
-portable
-|-|
+|objective|portable|workingperiod|sensorization|Unambiguity|score|
+|-|-|-|-|-|-|
+portable|***|1|1|1|3|
+workingperiod|0|***|1|1|2|
+sensorization|0|0|***|1|1|
+Unambiguity|0|0|0|***|0|
 
+## Rank of objectives in order of decreasing value of importance :
+### 1.Portable
+### 2.Working period
+### 3.sensorization
+### 4.Unambiguity
+
+## Problem definition 1.1
+### Developing a refreshable braille generating machine which is portable,has a efficient working period ,sensorized,
+### emboss the braille which has no ambiguity.
+
+## Identify constraints
+### 1.A light weight machine.
+### 2.Input should be given through smartphone.
+### 3.The braille emobosing speed of the machine should be about 1 hole per second.
+### 4.The diameter of the braille dots should be about 0.057inches.
+### 5.The height of the braille dot produced should be about 0.48mm.
+
+## Problem definition 1.2
+### Developing a refreshable braille generating machine which is portable ,has a efficient working ,sensorized,emboss the braille which has no ambiguity and the machine should have the light weight,input has to be given through smartphone,speed of embosement should be 1 hole per second.The dimensions of the machine should be small so that it is easy to carry and the braille dots produced should have 0.057 inch diameter and  0.0019 inch height.
+
+## Problem definition 1.3
+### Developing a refreshable braille generating machine which is portable ,has a efficient working ,sensorized,emboss the braille which has no ambiguity and the machine should have the light weight,input has to be given through smartphone,speed of embosement should be 1 hole per second.The dimensions of the machine should be small so that it is easy to carry and the braille dots produced should have 0.057 inch diameter and  0.0019 inch height.The encoding type needed for the machine is Grade-1 which is a letter by letter transcription used for basic literacy.
+### English is the preferred language to embose and unicode characters can be preferred as the output.The machine should include the function of conveying the message if the machine fails to convert the given input text through smartphone.
