@@ -1,7 +1,7 @@
 # NEED STATEMENT
 ### Having a refreshable braille generating machine will help blind people to access information easily.The machine is supposed to send data from smart phones.
 ### Designers: Sindhu,Shubhashree,Sumant,Suhas.
-###  Clients: Prof.Ashwin
+### Clients: Prof.Ashwin
 ### Users: Blind people
 
 
@@ -9,6 +9,7 @@
 |-|-|-|-|
 |1.|What kind of Braille generating machine is needed?|A text to braille convertor to help blinds.|Objective|
 |5.|How can we make the device free from ambiguity?|To avoid the ambiguity the machine can be made to embose the numeric symbol after each digit|objective|
+|3.|Does the machine should be automatic or a manual display control?|It should allow the user to control his/her reading speed by either displaying characters and traversing through the text regularly at an interval of user choice(automation mode) or by traversing whenever user prompts(Manual mode).|objective|
 |3.|Should the machine be handled by a sole person?|It can be handled by other blindpeople since sharing is not a objection.|Objective|
 |4.|What is the perspective towards mobility of the machine?|It must be portable. |Objective|
 |5.|which type of power supply to the machine can be convienient?|Power can be supplied through batteries with goodbattery life|Objective|
@@ -31,18 +32,18 @@
 |-|-|-|
 |1.|A braille generating device|A machine which is able to convert input text to output braille|
 |2.|Mobility of the machine is necessary factor since it helps the blind to carry the device easily|It must have light weight so that it can be portable|
-|3.|It must have a good durability of working peroid(at least 4-5 hours)|A efficient power supply is to be enabled or reserve battery can be used for this purpose|
-|4.| The device should not print the braille which has amiguity nature|An ambiguity can arise on the interpretation of the numbers with several digits.To avoid this the numeric symbol can be repeated with each digit.|
+|3.|It must have a good battery life.|A efficient power supply is to be enabled or reserve battery can be used for this purpose|
+|4.| The device should not print the braille which has ambiguity nature|An ambiguity can arise on the interpretation of the numbers with several digits.To avoid this the numeric symbol can be repeated with each digit.|
 |5.|The device must be able to sense the paper on which the braille has to be embossed.|Sensors must be included in the machine so that it can sense the presence of paper.|
 
 ## Identification of clients objectives
 |sl.no|Objectives|
 |-|-|
 |1.|Mobility of the machine,it must be portable.|
-|2.|The machine should work efficiently in the given duration of time.|
-|3.|The machine should be provided with good electric power supply or reserve batteries for working.|
-|4.|The machine must have sensors so that papers on which the braille to be embossed can be sensed.|
-|5.|Unambiguity in the embossed braille .|
+|2.|The machine should have a good battery life.|
+|3.|There should be no ambiguity in the braille embosed.|
+|4.|Automation mode or manual mode of traversing.|
+|5
 
 ## Pairwise comparison chart
 |objective|Unambiguity|battery life|portable||
