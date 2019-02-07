@@ -35,9 +35,6 @@
 
 ### The device, which is still in its prototype stage, has a built-in camera that can be used to take photos of any type of reading material, which is then converted into Braille, allowing a visually impaired person to read at any time they want.
 ### WORKING:  The camera itself is built on the back of the device, so all the person has to do — for example if he has a bill and wants to read it — he points the camera at the bill and takes the picture, and then the text will be translated into Braille on the top side of the device which has a built in refreshable Braille display that allows the visually impaired person to read the bill,”
-
-
-
 ## 5.Braille embosser
 ![](https://store.humanware.com/media/catalog/product/cache/9/image/9df78eab33525d08d6e5fb8d27136e95/j/u/juliet_1-1000x667.jpg)
 ### A braille embosser is an impact printer that renders text as tactile braille cells. Using braille translation software, a document can be embossed with relative ease, making braille production efficient and cost-effective.
