@@ -64,7 +64,7 @@ Automation/manual mode|0|0|0|***|0|
 ## Problem definition 1.1
 ### Developing a refreshable braille generating machine which emboses the braille with no ambiguity,which has a good battery life,which is portable and has either automation or manual mode of traversing.
 
-## Identify constraints
+## Identified constraints
 ### 1.A light weight machine.
 ### 2.Input should be given through smartphone.
 ### 3.The braille emobosing speed of the machine should be about 1 hole per second.
@@ -75,6 +75,15 @@ Automation/manual mode|0|0|0|***|0|
 ### Developing a refreshable braille generating machine which emboses the braille with no ambiguity,which has a good battery life,which is portable and has either automation or manual mode of traversing.
 ### It should be light weight machine so that it can be easy to carry,the input data must be given through the smartphone,the speed of the braille embosement must be a hole embosed persecond. The machine must be able to generate the braille dots of diameter range of 1.44mm to 1.6mm and height should be in the range 0.46mm to 0.6mm.
 
+## Identified Functions:
+### 1.It must be a movable one to print a sentence in a line.
+### 2.The machine must sense the paper to embose so that it wont embose on other sources.
+### 3.The machine should emboss grade1 transcription of braille.
+### 4.The machine should emboss in English language.
+### 5.The machine must print unicodecharacters and numeric codes.
+### 6.An error message should be the output if the mavhine is unable to convert into braille.
+### 7.Input function of text must include a nullcharacter or enter button is needed to be pressed so that a word is completed.  
 ## Problem definition 1.3
+
 ### Developing a refreshable braille generating machine which is portable ,has a efficient working ,sensorized,emboss the braille which has no ambiguity and the machine should have the light weight,input has to be given through smartphone,speed of embosement should be 1 hole per second.The dimensions of the machine should be small so that it is easy to carry and the braille dots produced should have 0.057 inch diameter and  0.0019 inch height.The encoding type needed for the machine is Grade-1 which is a letter by letter transcription used for basic literacy.
 ### English is the preferred language to embose and unicode characters can be preferred as the output.The machine should include the function of conveying the message if the machine fails to convert the given input text through smartphone.
