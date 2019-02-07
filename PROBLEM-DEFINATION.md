@@ -8,22 +8,24 @@
 |Sl.no|Questions|Answer|Question Type|
 |-|-|-|-|
 |1.|What kind of Braille generating machine is needed?|A text to braille convertor to help blinds.|Objective|
+|5.|How can we make the device free from ambiguity?|To avoid the ambiguity the machine can be made to embose the numeric symbol after each digit|objective|
 |3.|Should the machine be handled by a sole person?|It can be handled by other blindpeople since sharing is not a objection.|Objective|
 |4.|What is the perspective towards mobility of the machine?|It must be portable. |Objective|
-|5.|which type of power supply to the machine can be convienient?|Battery or electric supply can be given to the machine|Objective|
+|5.|which type of power supply to the machine can be convienient?|Power can be supplied through batteries with goodbattery life|Objective|
 |1.|What should be the maximum weight of the machine?|light weight so that it can be carried easily|constraint|
 |2.|How should the input to be given to the machine|Input should be given through the smartphone|constraint|
-|5|What should be the maximum working hours of the machine?|It should work for 5hours|constraint|
-|2.|What should be the size of the machine?|About 20*20cms dimensions|constraint|
-|3.|What should be the heights of the braille dots produced?|It should be 0.0019inches(0.48mm).|constraint|
-|4.|What should be the diameter of braille dots?|It should be 0.057 inches(1.44mm).|constraint|
-|4|What must be the required speed for the generation of braille?|1 hole per second|constraint|
-|1.|Does the machine be should be able to sense the paper?|This function can be included to make it userfriendly.   |Function|
+|2.|What should be the size of the machine?|In the range of 20*20*30cms dimensions|constraint|
+|3.|What should be the heights of the braille dots produced?|It should have minimum range of 0.46mm to 0.6mm .|constraint|
+|4.|What should be the diameter of braille dots?|It should be in the range of 1.44mm to 1.6mm|constraint|
+|4|What must be the required speed for the generation of braille?|1 hole per second since there are 6 pins to emboss one cell.|constraint|
+|5.|Does the machine should be movable to print a sentence in a line|It must be movable one to print a sentence in a line|Function|
+|1.|Does the machine be should be able to sense the paper?|This function can be included to make it userfriendly since the user is a blindperson|Function|
 |2.|What is the encoding type needed|Grade1 -a letter-by-letter transcription used for basic literacy is preferred|Function|
 |3.|How many languages can the braille machine emboss?|English is the preferred language to emboss the braille|Function|
 |4.|What is the desired output preferred ?|Unicode characters can be the preferred output but numeric codes,octal 2 digit ,binary 6 Bit can also be the output too|Function|
-|5.|How can we make the device free from ambiguity?|To avoid the ambiguity the machine can be made to embose the numeric symbol after each digit|Function|
+|2.|What kind of input word completion is preferred either by placing a nullcharacter or pressing the enter button?|Pressing the enter button is preferable|Function|
 |6.|Any messages must be conveyed if the machine unable to convert the given input text to braille?|An appropiate message can be included as a function for the machine to be more efficient.|Function|
+
 
 |sl.no|Observation and from Lit survey|Requirements|
 |-|-|-|
@@ -43,18 +45,18 @@
 |5.|Unambiguity in the embossed braille .|
 
 ## Pairwise comparison chart
-|objective|portable|workingperiod|sensorization|Unambiguity|score|
+|objective|Unambiguity|battery life|portable||
 |-|-|-|-|-|-|
-portable|***|1|1|1|3|
-workingperiod|0|***|1|1|2|
-sensorization|0|0|***|1|1|
-Unambiguity|0|0|0|***|0|
+Unambiguity|***|1|1|1|3|
+battery life|0|***|1|1|2|
+portable|0|0|***|1|1|
+|0|0|0|***|0|
 
 ## Rank of objectives in order of decreasing value of importance :
-### 1.Portable
-### 2.Working period
-### 3.sensorization
-### 4.Unambiguity
+### 1.
+### 2.
+### 3.
+### 4.
 
 ## Problem definition 1.1
 ### Developing a refreshable braille generating machine which is portable,has a efficient working period ,sensorized,
