@@ -9,6 +9,7 @@
 |-|-|-|-|
 |1.|What kind of Braille generating machine is needed?|A text to braille convertor to help blinds.|Objective|
 |5.|How can we make the device free from ambiguity?|To avoid the ambiguity the machine can be made to embose the numeric symbol after each digit|objective|
+|3.|Does the machine should include the buttons to go to the next line or a indication for the completion of the sentence?|Anything can be preferred|Objective| 
 |3.|Does the machine should be automatic or a manual display control?|It should allow the user to control his/her reading speed by either displaying characters and traversing through the text regularly at an interval of user choice(automation mode) or by traversing whenever user prompts(Manual mode).|objective|
 |3.|Should the machine be handled by a sole person?|It can be handled by other blindpeople since sharing is not a objection.|Objective|
 |4.|What is the perspective towards mobility of the machine?|It must be portable. |Objective|
@@ -25,6 +26,7 @@
 |3.|How many languages can the braille machine emboss?|English is the preferred language to emboss the braille|Function|
 |4.|What is the desired output preferred ?|Unicode characters can be the preferred output but numeric codes,octal 2 digit ,binary 6 Bit can also be the output too|Function|
 |2.|What kind of input word completion is preferred either by placing a nullcharacter or pressing the enter button?|Pressing the enter button is preferable|Function|
+|3.|Does the machine should include storage of files function so that it can be embosed at a later time?|It can be peferred.|Function|
 |6.|Any messages must be conveyed if the machine unable to convert the given input text to braille?|An appropiate message can be included as a function for the machine to be more efficient.|Function|
 
 
@@ -39,39 +41,39 @@
 ## Identification of clients objectives
 |sl.no|Objectives|
 |-|-|
+|1.|The machine should be able to convert text to braille.
 |1.|Mobility of the machine,it must be portable.|
 |2.|The machine should have a good battery life.|
 |3.|There should be no ambiguity in the braille embosed.|
 |4.|Automation mode or manual mode of traversing.|
-|5
 
 ## Pairwise comparison chart
-|objective|Unambiguity|battery life|portable||
+|objective|Unambiguity|battery life|portable|Automation/manual mode|score|
 |-|-|-|-|-|-|
 Unambiguity|***|1|1|1|3|
 battery life|0|***|1|1|2|
 portable|0|0|***|1|1|
-|0|0|0|***|0|
+Automation/manual mode|0|0|0|***|0|
 
 ## Rank of objectives in order of decreasing value of importance :
-### 1.
-### 2.
-### 3.
-### 4.
+### 1.Unambiguity.
+### 2.Battery life.
+### 3.Portable.
+### 4.Automation/Manual mode.
 
 ## Problem definition 1.1
-### Developing a refreshable braille generating machine which is portable,has a efficient working period ,sensorized,
-### emboss the braille which has no ambiguity.
+### Developing a refreshable braille generating machine which emboses the braille with no ambiguity,which has a good battery life,which is portable and has either automation or manual mode of traversing.
 
 ## Identify constraints
 ### 1.A light weight machine.
 ### 2.Input should be given through smartphone.
 ### 3.The braille emobosing speed of the machine should be about 1 hole per second.
-### 4.The diameter of the braille dots should be about 0.057inches.
-### 5.The height of the braille dot produced should be about 0.48mm.
+### 4.The diameter of the braille dots should be in the range of 1.44mm to 1.6mm.
+### 5.The height of the braille dot produced should be in the range 0.46mm to 0.6mm.
 
 ## Problem definition 1.2
-### Developing a refreshable braille generating machine which is portable ,has a efficient working ,sensorized,emboss the braille which has no ambiguity and the machine should have the light weight,input has to be given through smartphone,speed of embosement should be 1 hole per second.The dimensions of the machine should be small so that it is easy to carry and the braille dots produced should have 0.057 inch diameter and  0.0019 inch height.
+### Developing a refreshable braille generating machine which emboses the braille with no ambiguity,which has a good battery life,which is portable and has either automation or manual mode of traversing.
+### It should be light weight machine so that it can be easy to carry,the input data must be given through the smartphone,the speed of the braille embosement must be a hole embosed persecond. The machine must be able to generate the braille dots of diameter range of 1.44mm to 1.6mm and height should be in the range 0.46mm to 0.6mm.
 
 ## Problem definition 1.3
 ### Developing a refreshable braille generating machine which is portable ,has a efficient working ,sensorized,emboss the braille which has no ambiguity and the machine should have the light weight,input has to be given through smartphone,speed of embosement should be 1 hole per second.The dimensions of the machine should be small so that it is easy to carry and the braille dots produced should have 0.057 inch diameter and  0.0019 inch height.The encoding type needed for the machine is Grade-1 which is a letter by letter transcription used for basic literacy.
