@@ -36,17 +36,14 @@
 ### The device, which is still in its prototype stage, has a built-in camera that can be used to take photos of any type of reading material, which is then converted into Braille, allowing a visually impaired person to read at any time they want.
 ### WORKING:  The camera itself is built on the back of the device, so all the person has to do — for example if he has a bill and wants to read it — he points the camera at the bill and takes the picture, and then the text will be translated into Braille on the top side of the device which has a built in refreshable Braille display that allows the visually impaired person to read the bill,”
 
-## 5.Touchable Online Braille Generator
-![](https://www.researchgate.net/publication/305067625/figure/fig4/AS:382395418202115@1468181580887/Inexpensive-Force-Feedback-Mouse.png)
-### A prototype of a touchable online Braille generator has been developed for the visually impaired or blind using force feedback technology, which has been used in video games for years. Without expensive devices, this prototype allows blind people to access information on the Web by touching output Braille displays with a force feedback mouse. The data collected from user studies conducted with blind participants has provided valuable information about the optimal conditions for the use of the prototype. The end product of this research will enable visually impaired people to enjoy information on the Web more freely.
-### Many products have  been devel-oped  to  help  the  visually  impaired use  technology.  Several  Braille  out-put  and  input  devices  are  available, such as the Braille  Notetaker and voice synthesizers for  screen readers like JAWS.
 
-## 6.Braille embosser
+
+## 5.Braille embosser
 ![](https://store.humanware.com/media/catalog/product/cache/9/image/9df78eab33525d08d6e5fb8d27136e95/j/u/juliet_1-1000x667.jpg)
 ### A braille embosser is an impact printer that renders text as tactile braille cells. Using braille translation software, a document can be embossed with relative ease, making braille production efficient and cost-effective.
 ### Braille embossers usually need special braille paper which is thicker and more expensive than normal paper. Some high-end embossers are capable of printing on normal paper. Embossers can be either one-sided or two-sided. Duplex embossing requires lining up the dots so they do not overlap (called "interpoint" because the points on the other side are placed in between the points on the first side).
 
-## 7.Mountbatten Brailler
+## 6.Mountbatten Brailler
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mountbatten-Brailler.jpg/220px-Mountbatten-Brailler.jpg)
 ### The Mountbatten Brailler is an electronic machine used to type braille on braille paper. It uses the traditional "braille typewriter keyboard" of the Perkins Brailler with modern technology, giving it a number of additional features such as word processing, audio feedback and embossing. The machine was pioneered and developed at the United Kingdom's Royal National College for the Blind in Hereford by Ernest Bate.
 ### In addition to the traditional keyboard, the Mountbatten has several other features. These include memory which allows braille text files to be stored in much the same way as is done with a word processor, speech feedback allowing the user to listen to the text they have just typed or from files, and forward and back translation between text and braille. The Mountbatten can be connected to a printer allowing files to be printed as text, while a regular PC keyboard can be connected to the Mountbatten enabling text to be produced as contracted or uncontracted braille.
