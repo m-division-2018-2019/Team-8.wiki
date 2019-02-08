@@ -22,7 +22,7 @@
 |6.|What must be the required speed for the generation of braille?|1 hole per second since there are 6 pins to emboss one cell.|constraint|
 |7.|What must be the cost of production?|It should not be within Rs.5000.|Constraint|
 |1.|Does the machine should be movable to print a sentence in a line|It must be movable one to print a sentence in a line|Function|
-|2.|Does the machine be should be able to sense the paper?|This function can be included to make it userfriendly since the user is a blindperson|Function|
+|2.|Does the machine should be able to sense the paper?|This function can be included to make it userfriendly since the user is a blindperson|Function|
 |3.|What is the encoding type needed|Grade1 -a letter-by-letter transcription used for basic literacy is preferred|Function|
 |4.|How many languages can the braille machine emboss?|English is the preferred language to emboss the braille|Function|
 |5.|What is the desired output preferred ?|Unicode characters can be the preferred output but numeric codes,octal 2 digit ,binary 6 Bit can also be the output too|Function|
