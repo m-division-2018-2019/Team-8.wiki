@@ -16,7 +16,7 @@
 |7.|which type of power supply to the machine can be convienient?|Power can be supplied through batteries with goodbattery life|Objective|
 |1.|What should be the maximum weight of the machine?|light weight so that it can be carried easily|constraint|
 |2.|How should the input to be given to the machine|Input should be given through the smartphone|constraint|
-|3.|What should be the size of the machine?|In the range of 20*20*30cms dimensions|constraint|
+|3.|What should be the size of the machine?|In the range of 20,20,30cms(l,b,h) dimensions|constraint|
 |4.|What should be the heights of the braille dots produced?|It should have minimum range of 0.46mm to 0.6mm .|constraint|
 |5.|What should be the diameter of braille dots?|It should be in the range of 1.44mm to 1.6mm|constraint|
 |6.|What must be the required speed for the generation of braille?|1 hole per second since there are 6 pins to emboss one cell.|constraint|
