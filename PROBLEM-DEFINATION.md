@@ -20,6 +20,7 @@
 |4.|What should be the heights of the braille dots produced?|It should have minimum range of 0.46mm to 0.6mm .|constraint|
 |5.|What should be the diameter of braille dots?|It should be in the range of 1.44mm to 1.6mm|constraint|
 |6.|What must be the required speed for the generation of braille?|1 hole per second since there are 6 pins to emboss one cell.|constraint|
+|7.|What must be the cost of production?|It should not be within Rs.5000.|Constraint|
 |1.|Does the machine should be movable to print a sentence in a line|It must be movable one to print a sentence in a line|Function|
 |2.|Does the machine be should be able to sense the paper?|This function can be included to make it userfriendly since the user is a blindperson|Function|
 |3.|What is the encoding type needed|Grade1 -a letter-by-letter transcription used for basic literacy is preferred|Function|
