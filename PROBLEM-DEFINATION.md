@@ -8,7 +8,7 @@
 |Sl.no|Questions|Answer|Question Type|
 |-|-|-|-|
 |1.|What kind of Braille generating machine is needed?|A text to braille convertor to help blinds.|Objective|
-|2.|How can we make the device free from ambiguity?|To avoid the ambiguity the machine can be made to embose the numeric symbol after each digit|objective|
+|2.|How can we make the device free from ambiguity?|To avoid the ambiguity the machine can be made to emboss the numeric symbol after each digit|objective|
 |3.|Does the machine should include the buttons to go to the next line or a indication for the completion of the sentence?|Anything can be preferred|Objective| 
 |4.|Does the machine should be automatic or a manual display control?|It should allow the user to control his/her reading speed by either displaying characters and traversing through the text regularly at an interval of user choice(automation mode) or by traversing whenever user prompts(Manual mode).|objective|
 |5.|Should the machine be handled by a sole person?|It can be handled by other blindpeople since sharing is not a objection.|Objective|
