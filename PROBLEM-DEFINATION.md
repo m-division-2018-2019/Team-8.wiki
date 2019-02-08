@@ -13,7 +13,7 @@
 |4.|Does the machine should be automatic or a manual display control?|It should allow the user to control his/her reading speed by either displaying characters and traversing through the text regularly at an interval of user choice(automation mode) or by traversing whenever user prompts(Manual mode).|objective|
 |5.|Should the machine be handled by a sole person?|It can be handled by other blindpeople since sharing is not a objection.|Objective|
 |6.|What is the perspective towards mobility of the machine?|It must be portable. |Objective|
-|7.|which type of power supply to the machine can be convienient?|Power can be supplied through batteries with goodbattery life|Objective|
+|7.|which type of power supply to the machine can be convienient?|Power can be supplied through secondary batteries with good battery life.|Objective|
 |1.|What should be the maximum weight of the machine?|light weight so that it can be carried easily|constraint|
 |2.|How should the input to be given to the machine|Input should be given through the smartphone|constraint|
 |3.|What should be the size of the machine?|In the range of 20,20,30cms(l,b,h) dimensions|constraint|
