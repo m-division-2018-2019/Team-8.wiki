@@ -1,4 +1,5 @@
-# PROBLEM DEFINITION
+# Task 2.1
+#  PROBLEM DEFINITION
   ## Objectives:
 ### 1)The machine should be able to convert text to braille.
 ### 2)Mobility of the machine,it must be portable.
@@ -19,4 +20,9 @@
 ### 5)The machine must print uni code characters,special symbols and numeric codes.
 ### 6)An error message should be the output if the machine is unable to convert into braille.
 ### 7)Input function of text must include a null character on enter button is needed to be pressed so that a word is completed.
+
+# Task 2.2
+|sl.no|Inputs|Output|
+|-|-|-|
+|1.|   
 
