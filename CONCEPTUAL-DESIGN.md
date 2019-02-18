@@ -21,3 +21,4 @@ The machine should be movable to print the sentence in one line,it must sense th
 ### 4.Embossing braille dots.
 
 ![rev](https://user-images.githubusercontent.com/47137650/52970766-0702f700-33db-11e9-9b34-61069b68dc62.jpg)
+# Glass box representation
