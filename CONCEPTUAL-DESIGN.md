@@ -13,3 +13,9 @@ The machine should be movable to print the sentence in one line,it must sense th
 # Black box representation
 
 ![](https://user-images.githubusercontent.com/47137650/52959657-bda3af00-33bc-11e9-80c5-e65be3536391.jpg)
+
+# Functions of the system 
+### 1. Accepting the text from the smartphone.
+### 2.Conversion of text to code.
+### 3.Conversion of ascii value of code to braille.
+### 4.Embossing braille dots
