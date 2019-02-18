@@ -18,4 +18,5 @@ The machine should be movable to print the sentence in one line,it must sense th
 ### 1. Accepting the text from the smartphone.
 ### 2.Conversion of text to code.
 ### 3.Conversion of ascii value of code to braille.
-### 4.Embossing braille dots
+### 4.Embossing braille dots.
+![](![rev](https://user-images.githubusercontent.com/47137650/52970621-76c4b200-33da-11e9-98d9-0e588d9d6c69.jpg))
