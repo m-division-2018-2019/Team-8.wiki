@@ -10,4 +10,6 @@ The machine should be movable to print the sentence in one line,it must sense th
 |3.|code|Transliteration|
 |4.|sensor|completion notification|
 
-![](blob:https://web.whatsapp.com/ae23129e-8d7a-4dee-a1b0-edf4ccad0251)
+# Black box representation
+
+![](https://user-images.githubusercontent.com/47137650/52959657-bda3af00-33bc-11e9-80c5-e65be3536391.jpg)
