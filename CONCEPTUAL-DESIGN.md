@@ -24,4 +24,7 @@ The machine should be movable to print the sentence in one line,it must sense th
 # Glass box representation
 ![review](https://user-images.githubusercontent.com/47137650/52972079-b17d1900-33df-11e9-8708-f5329a4dfad4.jpg)
 
+# Morphological chart
+|Function|Mean1|Mean2|Mean3|Mean4|
+|1.|
 
