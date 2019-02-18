@@ -19,4 +19,5 @@ The machine should be movable to print the sentence in one line,it must sense th
 ### 2.Conversion of text to code.
 ### 3.Conversion of ascii value of code to braille.
 ### 4.Embossing braille dots.
-![](![rev](https://user-images.githubusercontent.com/47137650/52970621-76c4b200-33da-11e9-98d9-0e588d9d6c69.jpg))
+
+![rev](https://user-images.githubusercontent.com/47137650/52970766-0702f700-33db-11e9-9b34-61069b68dc62.jpg)
