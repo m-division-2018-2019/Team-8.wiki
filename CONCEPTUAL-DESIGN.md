@@ -34,3 +34,6 @@ The machine should be movable to print the sentence in one line,it must sense th
 # DESIGNS
 
 ![1](https://user-images.githubusercontent.com/47137650/52989974-e9aa4900-342b-11e9-9432-a47f7c8dbe7a.jpg)
+
+![rews2](https://user-images.githubusercontent.com/47137650/52990097-8bca3100-342c-11e9-91b4-54a1c6a12206.jpg)
+
