@@ -37,3 +37,5 @@ The machine should be movable to print the sentence in one line,it must sense th
 
 ![rews2](https://user-images.githubusercontent.com/47137650/52990097-8bca3100-342c-11e9-91b4-54a1c6a12206.jpg)
 
+
+![rews](https://user-images.githubusercontent.com/47137650/52990180-03985b80-342d-11e9-8bad-17641a5b5ea7.jpg)
