@@ -25,6 +25,9 @@ The machine should be movable to print the sentence in one line,it must sense th
 ![review](https://user-images.githubusercontent.com/47137650/52972079-b17d1900-33df-11e9-8708-f5329a4dfad4.jpg)
 
 # Morphological chart
-|Function|Mean1|Mean2|Mean3|Mean4|
-|1.|
-
+|sl.no|Function|Mean1|Mean2|Mean3|
+|-|-|-|-|-|
+|1.|power supply|Ac supply|solar power|Battery source|
+|2.|Accepting the input|normal text|ascii value of braille|microphone|
+|3.|Conversion|Binary code|Sound hypothesis|Transistors,Relays,registers|
+|4.|Embossment of braille| End effector(solenoid)|Movable conveyor belt|roller mechanism|
