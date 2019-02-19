@@ -32,10 +32,17 @@ The machine should be movable to print the sentence in one line,it must sense th
 |3.|Conversion|Binary code|Sound hypothesis|Transistors,Relays,registers|
 |4.|Embossment of braille| End effector(solenoid)|Movable conveyor belt|roller mechanism|
 # DESIGNS
-
+## Design 1
 ![1](https://user-images.githubusercontent.com/47137650/52989974-e9aa4900-342b-11e9-9432-a47f7c8dbe7a.jpg)
 
+
+## Design 2
 ![rews2](https://user-images.githubusercontent.com/47137650/52990097-8bca3100-342c-11e9-91b4-54a1c6a12206.jpg)
 
-
+## Design 3
 ![rews](https://user-images.githubusercontent.com/47137650/52990180-03985b80-342d-11e9-8bad-17641a5b5ea7.jpg)
+
+## Design 4
+![rews4](https://user-images.githubusercontent.com/47137650/52990527-9259a800-342e-11e9-8fdd-fae7300a0d61.jpg)
+
+
