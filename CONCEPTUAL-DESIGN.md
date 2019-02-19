@@ -31,3 +31,6 @@ The machine should be movable to print the sentence in one line,it must sense th
 |2.|Accepting the input|normal text|ascii value of braille|microphone|
 |3.|Conversion|Binary code|Sound hypothesis|Transistors,Relays,registers|
 |4.|Embossment of braille| End effector(solenoid)|Movable conveyor belt|roller mechanism|
+# DESIGNS
+
+![1](https://user-images.githubusercontent.com/47137650/52989974-e9aa4900-342b-11e9-9432-a47f7c8dbe7a.jpg)
