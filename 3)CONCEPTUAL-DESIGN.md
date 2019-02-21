@@ -40,5 +40,5 @@ The machine should be movable to print the sentence in one line,it must sense th
 ## Design 3
 ![design 3](https://user-images.githubusercontent.com/47137799/53154007-b3adc600-35df-11e9-9fe0-2e7d9e3020fa.jpg)
 ## Design 4
+![design 4](https://user-images.githubusercontent.com/47137799/53154600-2f5c4280-35e1-11e9-8a6b-d69b6b99b466.jpg)
 
-## Design 5
