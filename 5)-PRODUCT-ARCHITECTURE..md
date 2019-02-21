@@ -43,7 +43,7 @@ Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Spatial Interaction|0|0|0|
 
 Explanation:
-This unit sends data to Input conversion unit.
+This unit sends data to Input conversion unit.And there is an interaction of paper with printing unit.
 
 
 
@@ -57,8 +57,7 @@ This unit sends data to Input conversion unit.
 |Spatial Interaction|0|0|0|
 
 Explanation:
-
-
+There will be an interaction of data and electrical signals with
 
 
 |MECHANICAL UNIT| | | | 
