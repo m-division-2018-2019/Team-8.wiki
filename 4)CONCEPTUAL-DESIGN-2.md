@@ -13,7 +13,7 @@
 |Portable|  7 |
 |Automation/Manual mode| 5   |
    
-## PUgH Chart
+## PUGH Chart
 |**Objectives**|**Weightage**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
 |------|------|------|-------|------|-------|
 |Unambiguity|10|Datum|
