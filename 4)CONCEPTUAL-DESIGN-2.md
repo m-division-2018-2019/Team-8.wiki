@@ -33,8 +33,8 @@
 | |Battery life|Datum||
 | |Portable|Datum||
 | |Automation/Manual mode|Datum||
-|2|Unambiguity|+20||
-| |Battery Life|-8||
+|2|Unambiguity|+20|Design|
+| |Battery Life|-8|There is no battery used in this design and it depends on the battery of the input device.|
 | |Portable|14||
 | |Automation/Manual mode|-5||
 |3|Unambiguity|-10||
