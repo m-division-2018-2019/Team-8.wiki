@@ -33,11 +33,11 @@
 | |Battery life|Datum||
 | |Portable|Datum||
 | |Automation/Manual mode|Datum||
-|2|Unambiguity|+20|This design is effecient and their will be no errors while printing as there will be only one pin used, therefore there will be less confusion.|
+|2|Unambiguity|+20|This design is efficient and their will be no errors while printing as there will be only one pin used, therefore there will be less confusion.|
 | |Battery Life|-8|There is no battery used in this design and it depends on the battery of the input device.|
 | |Portable|14|This design is a bit smaller in size, and the components used are less n number. So it is easy to carry.|
 | |Automation/Manual mode|-5|In this design there is no bluetooth technology and the message should be passed through manually.|
-|3|Unambiguity|-10||
+|3|Unambiguity|-10|The piston used in this design may fail to prick deeply sometimes, So it may make error.|
 | |Battery Life|-8||
 | |Portable|14||
 | |Automation/Manual mode|-5||
