@@ -35,7 +35,7 @@
 | |Automation/Manual mode|Datum||
 |2|Unambiguity|+20|This design is effecient and their will be no errors while printing as there will be only one pin used, therefore there will be less confusion.|
 | |Battery Life|-8|There is no battery used in this design and it depends on the battery of the input device.|
-| |Portable|14||
+| |Portable|14|This design is a bit smaller in size, and the components used are less n number. So it is easy to carry.|
 | |Automation/Manual mode|-5||
 |3|Unambiguity|-10||
 | |Battery Life|-8||
