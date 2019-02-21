@@ -8,18 +8,18 @@
 ##  Weightages for the stated objectives
 |Objectives|Weightage|
 |-----|----|
-|Unambiguity|    |
-|Battery Life|    |
-|Portable|   |
-|Automation/Manual mode|    |
+|Unambiguity| 10   |
+|Battery Life|  8  |
+|Portable|  7 |
+|Automation/Manual mode| 5   |
    
-## PUBH Chart
+## PUgH Chart
 |**Objectives**|**Weightage**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
 |------|------|------|-------|------|-------|
-|Unambiguity|
-|Battery Life|
-|Portable|
-|Automation/Manual mode|
+|Unambiguity|10|
+|Battery Life|8|
+|Portable|7|
+|Automation/Manual mode|5|
 ## Justifications
 |Design Idea No|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
