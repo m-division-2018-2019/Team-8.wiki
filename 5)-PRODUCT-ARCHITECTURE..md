@@ -37,10 +37,10 @@ Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |INPUT ACCEPTING UNIT | | | | 
 |------|-------|------|-----|
 | |Input conversion unit|Mechanical unit|Printing unit|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+|Energy Interaction|0|0|0|
+|Data Interaction|1|0|0|
+|Material Interaction|0|0|1|
+|Spatial Interaction|0|0|0|
 
 Explanation:
 
@@ -51,10 +51,10 @@ Explanation:
 |INPUT CONVERSION UNIT| | | | 
 |------|-------|------|-----|
 | |Input accepting unit|Mechanical unit|Printing unit|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+|Energy Interaction|0|0|0|
+|Data Interaction|1|1|0|
+|Material Interaction|0|0|0|
+|Spatial Interaction|0|0|0|
 
 Explanation:
 
@@ -64,10 +64,10 @@ Explanation:
 |MECHANICAL UNIT| | | | 
 |------|-------|------|-----|
 | |Input accepting unit |Input conversion unit|Printing unit|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+|Energy Interaction|0|0|1|
+|Data Interaction|0|1|0|
+|Material Interaction|0|0|0|
+|Spatial Interaction|0|0|1|
 
 Explanation:
 
@@ -77,10 +77,10 @@ Explanation:
 |PRINTING UNIT| | | | 
 |------|-------|------|-----|
 | |Input accepting unit|Input conversion unit|Printing unit|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+|Energy Interaction|0|0|1|
+|Data Interaction|0|0|0|
+|Material Interaction|1|0|0|
+|Spatial Interaction|0|0|1|
 
 Explanation:
 
