@@ -40,11 +40,11 @@
 |3|Unambiguity|-10|The piston used in this design may fail to prick deeply sometimes, So it may make confusion.|
 | |Battery Life|-8|In this design battery is not used. So the components entirely depend on the battery of the input device. So machine fails to work for the long period. |
 | |Portable|14|The components used in this device are light in weight. The rack and pinon are made up of fibre .So it is easy to carry. |
-| |Automation/Manual mode|-5||
-|4|Unambiguity|10||
-| |Battery Life|16||
-| |Portable|-7||
-| |Automation/Manual mode|-10||
+| |Automation/Manual mode|-5|In this design input is completely operated by manual mode. So, it is less automatic as in compared  to datum.|
+|4|Unambiguity|10|As there is a single pin in this technology. We can observe less errors or no errors in the output and the linkage mechanism is more efficient.|
+| |Battery Life|16|There is a usage of separate battery in this design so the machine will work for the prolonged period.|
+| |Portable|-7|The machine is a bit bulky in nature as there is a usage of iron rollers. So, it is very difficult to move from one place to another.|
+| |Automation/Manual mode|-10|Insertion of the paper should be done manually, So it is less automotive in nature. |
 
 
 # Function Tree
