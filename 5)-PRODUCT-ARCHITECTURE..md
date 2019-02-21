@@ -14,7 +14,7 @@
 
 ## Clustring of the system
 
-
+![img_20190221_205805](https://user-images.githubusercontent.com/47137799/53181215-28ebbc00-361d-11e9-9d52-688e2948a66d.jpg)
 
 # Sub Systems list:
 |Sl.No|Sub System Name|
