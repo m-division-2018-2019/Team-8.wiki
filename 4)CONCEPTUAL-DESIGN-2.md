@@ -33,7 +33,7 @@
 | |Battery life|Datum||
 | |Portable|Datum||
 | |Automation/Manual mode|Datum||
-|2|Unambiguity|+20|Design|
+|2|Unambiguity|+20|This design is effecient and their will be no errors while printing as there will be only one pin used, therefore there will be less confusion.|
 | |Battery Life|-8|There is no battery used in this design and it depends on the battery of the input device.|
 | |Portable|14||
 | |Automation/Manual mode|-5||
