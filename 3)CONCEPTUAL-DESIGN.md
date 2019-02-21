@@ -34,7 +34,7 @@ The machine should be movable to print the sentence in one line,it must sense th
 |5.|Notification|paper sense using sensors|completion sense|buzzers to notify|
 # DESIGNS
 ## Design 1
-![](blob:https://web.whatsapp.com/afdee2d5-6df3-4e42-8ecc-1e2def99ebc6)
+
 
 ## Design 2
 ![rews2](https://user-images.githubusercontent.com/47137650/52990097-8bca3100-342c-11e9-91b4-54a1c6a12206.jpg)
