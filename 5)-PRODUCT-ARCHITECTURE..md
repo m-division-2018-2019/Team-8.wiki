@@ -43,7 +43,7 @@ Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Spatial Interaction|0|0|0|
 
 Explanation:
-
+This unit sends data to Input conversion unit.
 
 
 
