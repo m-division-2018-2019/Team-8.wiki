@@ -35,11 +35,11 @@
 | |Automation/Manual mode|Datum||
 |2|Unambiguity|+20|This design is efficient and their will be no errors while printing as there will be only one pin used, therefore there will be less confusion.|
 | |Battery Life|-8|There is no battery used in this design and it depends on the battery of the input device.|
-| |Portable|14|This design is a bit smaller in size, and the components used are less n number. So it is easy to carry.|
+| |Portable|14|This design is a bit smaller in size, and the components used are less in number. So it is easy to carry.|
 | |Automation/Manual mode|-5|In this design there is no bluetooth technology and the message should be passed through manually.|
-|3|Unambiguity|-10|The piston used in this design may fail to prick deeply sometimes, So it may make error.|
-| |Battery Life|-8||
-| |Portable|14||
+|3|Unambiguity|-10|The piston used in this design may fail to prick deeply sometimes, So it may make confusion.|
+| |Battery Life|-8|In this design battery is not used. So the components entirely depend on the battery of the input device. So machine fails to work for the long period. |
+| |Portable|14|The components used in this device are light in weight. The rack and pinon are made up of fibre .So it is easy to carry. |
 | |Automation/Manual mode|-5||
 |4|Unambiguity|10||
 | |Battery Life|16||
