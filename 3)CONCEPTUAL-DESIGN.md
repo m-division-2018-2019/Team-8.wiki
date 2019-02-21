@@ -38,7 +38,7 @@ The machine should be movable to print the sentence in one line,it must sense th
 ## Design 2
 ![design 2](https://user-images.githubusercontent.com/47137799/53153746-1357a180-35df-11e9-9c20-d55eba95daec.jpg)
 ## Design 3
-
+![design 3](https://user-images.githubusercontent.com/47137799/53154007-b3adc600-35df-11e9-9fe0-2e7d9e3020fa.jpg)
 ## Design 4
 
 ## Design 5
