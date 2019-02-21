@@ -37,3 +37,49 @@ Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Material Interaction|
 |Spatial Interaction|
 
+Explanation:
+
+
+
+
+
+|SUB SYSTEM 2 | | | | 
+|------|-------|------|-----|
+| |Sub system 1| Sub system 3| Sub system 4|
+|Energy Interaction|
+|Data Interaction|
+|Material Interaction|
+|Spatial Interaction|
+
+Explanation:
+
+
+
+
+|SUB SYSTEM 3 | | | | 
+|------|-------|------|-----|
+| |Sub system 1| Sub system 2| Sub system 4|
+|Energy Interaction|
+|Data Interaction|
+|Material Interaction|
+|Spatial Interaction|
+
+Explanation:
+
+
+
+
+|SUB SYSTEM 4 | | | | 
+|------|-------|------|-----|
+| |Sub system 1| Sub system 2| Sub system 3|
+|Energy Interaction|
+|Data Interaction|
+|Material Interaction|
+|Spatial Interaction|
+
+Explanation:
+
+
+
+
+
