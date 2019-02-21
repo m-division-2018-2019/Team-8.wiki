@@ -43,6 +43,7 @@ Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Spatial Interaction|0|0|0|
 
 Explanation:
+
 This unit sends data to Input conversion unit.And there is an interaction of paper with printing unit.
 
 
@@ -57,7 +58,8 @@ This unit sends data to Input conversion unit.And there is an interaction of pap
 |Spatial Interaction|0|0|0|
 
 Explanation:
-There will be an interaction of data and electrical signals with
+
+There will be an interaction of data and electrical signals with Input accepting unit and Mechanical unit.
 
 
 |MECHANICAL UNIT| | | | 
@@ -70,12 +72,13 @@ There will be an interaction of data and electrical signals with
 
 Explanation:
 
+There will be spatial interaction and interaction of energy  with printing unit as motors has move.
 
 
 
 |PRINTING UNIT| | | | 
 |------|-------|------|-----|
-| |Input accepting unit|Input conversion unit|Printing unit|
+| |Input accepting unit|Input conversion unit|Mechanical unit|
 |Energy Interaction|0|0|1|
 |Data Interaction|0|0|0|
 |Material Interaction|1|0|0|
@@ -83,7 +86,7 @@ Explanation:
 
 Explanation:
 
-
+There will be a interaction of braille paper with Input as to be accepting unit which has to be printed.
 
 
 
