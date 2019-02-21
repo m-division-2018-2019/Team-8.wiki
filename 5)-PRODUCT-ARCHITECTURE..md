@@ -12,6 +12,9 @@
 | |Indication of completion of printing|
 | |Error notification|
 
+## Clustring of the system
+
+
 
 # Sub Systems list:
 |Sl.No|Sub System Name|
