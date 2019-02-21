@@ -14,10 +14,10 @@
 # Sub Systems list:
 |Sl.No|Sub System Name|
 |-----|-----|
-|1| |
-|2| |
-|3| |
-|4| |
+|1|Input accepting unit|
+|2|Input conversion unit|
+|3|Mechanical unit|
+|4|Printing unit|
 
 # Interaction details:
 
@@ -29,9 +29,9 @@ Data Interactions:Signals (tactile, acoustic, electrical, visual, etc.) that mus
 
 Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the sub systems.
 
-|SUB SYSTEM 1 | | | | 
+|INPUT ACCEPTING UNIT | | | | 
 |------|-------|------|-----|
-| |Sub system 2| Sub system 3| Sub system 4|
+| |Input conversion unit|Mechanical unit|Printing unit|
 |Energy Interaction|
 |Data Interaction|
 |Material Interaction|
@@ -43,9 +43,9 @@ Explanation:
 
 
 
-|SUB SYSTEM 2 | | | | 
+|INPUT CONVERSION UNIT| | | | 
 |------|-------|------|-----|
-| |Sub system 1| Sub system 3| Sub system 4|
+| |Input accepting unit|Mechanical unit|Printing unit|
 |Energy Interaction|
 |Data Interaction|
 |Material Interaction|
@@ -56,9 +56,9 @@ Explanation:
 
 
 
-|SUB SYSTEM 3 | | | | 
+|MECHANICAL UNIT| | | | 
 |------|-------|------|-----|
-| |Sub system 1| Sub system 2| Sub system 4|
+| |Input accepting unit |Input conversion unit|Printing unit|
 |Energy Interaction|
 |Data Interaction|
 |Material Interaction|
@@ -69,9 +69,9 @@ Explanation:
 
 
 
-|SUB SYSTEM 4 | | | | 
+|PRINTING UNIT| | | | 
 |------|-------|------|-----|
-| |Sub system 1| Sub system 2| Sub system 3|
+| |Input accepting unit|Input conversion unit|Printing unit|
 |Energy Interaction|
 |Data Interaction|
 |Material Interaction|
