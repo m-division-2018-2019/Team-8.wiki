@@ -16,10 +16,10 @@
 ## PUgH Chart
 |**Objectives**|**Weightage**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
 |------|------|------|-------|------|-------|
-|Unambiguity|10|
-|Battery Life|8|
-|Portable|7|
-|Automation/Manual mode|5|
+|Unambiguity|10|Datum|
+|Battery Life|8|Datum|
+|Portable|7|Datum|
+|Automation/Manual mode|5|Datum|
 ## Justifications
 |Design Idea No|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
