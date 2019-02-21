@@ -1,6 +1,18 @@
 # Function Tree
 ![img_20190221_205625](https://user-images.githubusercontent.com/47137799/53180731-3c4a5780-361c-11e9-8bc9-44425db5f55a.jpg)
 
+## Functions and Subfunctions
+|Function|Subfunction|
+|-|-|
+|1.Accepting the input|Accepting the text|
+| |Indication for the acception of input|
+|2.Converting text to braille code|Translation|
+| |Submission of ascii value|
+|3.Printing the braille code|Placing the pin at right position|
+| |Indication of completion of printing|
+| |Error notification|
+
+
 # Sub Systems list:
 |Sl.No|Sub System Name|
 |-----|-----|
