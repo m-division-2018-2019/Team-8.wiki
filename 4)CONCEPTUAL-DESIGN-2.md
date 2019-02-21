@@ -16,27 +16,33 @@
 ## PUGH Chart
 |**Objectives**|**Weightage**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
 |------|------|------|-------|------|-------|
-|Unambiguity|10|Datum|
-|Battery Life|8|Datum|
-|Portable|7|Datum|
-|Automation/Manual mode|5|Datum|
+|Unambiguity|10|Datum|++|-|+|
+|Battery Life|8|Datum|-|-|++|
+|Portable|7|Datum|++|++|-|
+|Automation/Manual mode|5|Datum|-|-|--|
+|+Score| |0|34|14|26|
+|-Score| |0|-13|-23|-17|
+|Total|  |0|21|-9|9|
+
+### The Best Concept selected is Design Idea 4
+
 ## Justifications
 |Design Idea No|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
-|1|Unambiguity||||
-| |Battery life||||
-| |Portable||||
-| |Automation/Manual mode||||
-|2|Unambiguity||||
-| |Battery Life||||
-| |Portable||||
-| |Automation/Manual mode||||
-|3|Unambiguity||||
-| |Battery Life||||
-| |Portable||||
-| |Automation/Manual mode||||
-|4|Unambiguity||||
-| |Battery Life||||
-| |Portable||||
-| |Automation/Manual mode||||
+|1|Unambiguity|Datum||
+| |Battery life|Datum||
+| |Portable|Datum||
+| |Automation/Manual mode|Datum||
+|2|Unambiguity|+20||
+| |Battery Life|-8||
+| |Portable|14||
+| |Automation/Manual mode|-5||
+|3|Unambiguity|-10||
+| |Battery Life|-8||
+| |Portable|14||
+| |Automation/Manual mode|-5||
+|4|Unambiguity|10||
+| |Battery Life|16||
+| |Portable|-7||
+| |Automation/Manual mode|-10||
 
