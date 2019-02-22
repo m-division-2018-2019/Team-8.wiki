@@ -24,7 +24,7 @@
 |-Score| |0|-13|-23|-17|
 |Total|  |0|21|-9|9|
 
-### The Best Concept selected is Design Idea 4
+### The Best Concept selected is Design Idea 2
 
 ## Justifications
 |Design Idea No|Objective|Score given|Justification|
