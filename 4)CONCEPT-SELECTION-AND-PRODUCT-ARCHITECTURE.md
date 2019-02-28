@@ -85,39 +85,39 @@ Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
 
 |Vertical motion unit | | | | 
 |------|-------|------|-----|
-| |Input conversion unit|Mechanical unit|Printing unit|
+| |Horizontal motion unit|pricking unit|Paper motion unit|
 |Energy Interaction|0|0|0|
-|Data Interaction|1|0|0|
-|Material Interaction|0|0|1|
-|Spatial Interaction|0|0|0|
+|Data Interaction|0|0|0|
+|Material Interaction|0|0|0|
+|Spatial Interaction|1|1|0|
 
 Explanation:
 
-This unit sends data to Input conversion unit.And there is an interaction of paper with printing unit.
+This unit sends data to Input conversion unit.And there is an interaction of paper with printing unit.Because they all are arranged 
 
 
 
 
 |Horizontal motion unit| | | | 
 |------|-------|------|-----|
-| |Input accepting unit|Mechanical unit|Printing unit|
+| |Vertical motion unit|pricking unit|Paper motion unit|
 |Energy Interaction|0|0|0|
-|Data Interaction|1|1|0|
+|Data Interaction|0|0|0|
 |Material Interaction|0|0|0|
-|Spatial Interaction|0|0|0|
+|Spatial Interaction|1|1|0|
 
 Explanation:
 
-There will be an interaction of data and electrical signals with Input accepting unit and Mechanical unit.
+Horizontal motion unit will have a spatial interaction with  a vertical motion unit and pricking unit.
 
 
 |pricking unit| | | | 
 |------|-------|------|-----|
-| |Input accepting unit |Input conversion unit|Printing unit|
-|Energy Interaction|0|0|1|
-|Data Interaction|0|1|0|
-|Material Interaction|0|0|0|
-|Spatial Interaction|0|0|1|
+||Vertical motion unit|Horizontal motion unit|Paper motion unit|
+|Energy Interaction|0|0|0|
+|Data Interaction|0|0|0|
+|Material Interaction|0|0|1|
+|Spatial Interaction|1|1|0|
 
 Explanation:
 
@@ -127,10 +127,10 @@ There will be spatial interaction and interaction of energy  with printing unit 
 
 |Paper motion unit| | | | 
 |------|-------|------|-----|
-| |Input accepting unit|Input conversion unit|Mechanical unit|
-|Energy Interaction|0|0|1|
+||Vertical motion unit |Horizontal motion unit|pricking unit|
+|Energy Interaction|0|0|0|
 |Data Interaction|0|0|0|
-|Material Interaction|1|0|0|
+|Material Interaction|0|0|1|
 |Spatial Interaction|0|0|1|
 
 Explanation:
