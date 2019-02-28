@@ -83,7 +83,7 @@ Data Interactions:Signals (tactile, acoustic, electrical, visual, etc.) that mus
 
 Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the sub systems.
 
-|INPUT ACCEPTING UNIT | | | | 
+|Vertical motion unit | | | | 
 |------|-------|------|-----|
 | |Input conversion unit|Mechanical unit|Printing unit|
 |Energy Interaction|0|0|0|
@@ -98,7 +98,7 @@ This unit sends data to Input conversion unit.And there is an interaction of pap
 
 
 
-|INPUT CONVERSION UNIT| | | | 
+|Horizontal motion unit| | | | 
 |------|-------|------|-----|
 | |Input accepting unit|Mechanical unit|Printing unit|
 |Energy Interaction|0|0|0|
@@ -111,7 +111,7 @@ Explanation:
 There will be an interaction of data and electrical signals with Input accepting unit and Mechanical unit.
 
 
-|MECHANICAL UNIT| | | | 
+|pricking unit| | | | 
 |------|-------|------|-----|
 | |Input accepting unit |Input conversion unit|Printing unit|
 |Energy Interaction|0|0|1|
@@ -125,7 +125,7 @@ There will be spatial interaction and interaction of energy  with printing unit 
 
 
 
-|PRINTING UNIT| | | | 
+|Paper motion unit| | | | 
 |------|-------|------|-----|
 | |Input accepting unit|Input conversion unit|Mechanical unit|
 |Energy Interaction|0|0|1|
