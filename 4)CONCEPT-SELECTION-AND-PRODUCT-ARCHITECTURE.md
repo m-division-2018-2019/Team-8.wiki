@@ -68,10 +68,10 @@
 # Sub Systems list:
 |Sl.No|Sub System Name|
 |-----|-----|
-|1|Input accepting unit|
-|2|Input conversion unit|
-|3|Mechanical unit|
-|4|Printing unit|
+|1|Vertical motion unit|
+|2|Horizontal motion unit|
+|3|pricking unit|
+|4|Paper motion unit|
 
 # Interaction details:
 
