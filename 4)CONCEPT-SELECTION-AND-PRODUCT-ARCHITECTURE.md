@@ -6,7 +6,7 @@
 ### 4)Automation/Manual mode
 
 ##  Weightages for the stated objectives
-|Objectives|Weightage|
+|Objectives|Weightage|## 
 |-----|----|
 |Unambiguity| 10   |
 |Battery Life|  8  |
@@ -93,7 +93,7 @@ Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
 
 Explanation:
 
-This unit sends data to Input conversion unit.And there is an interaction of paper with printing unit.Because they all are arranged 
+Vertical motion unit will have a spatial interaction with  a Horizontal motion unit and pricking unit.Because they all are arranged spatially in one plane of wood .
 
 
 
@@ -108,7 +108,7 @@ This unit sends data to Input conversion unit.And there is an interaction of pap
 
 Explanation:
 
-Horizontal motion unit will have a spatial interaction with  a vertical motion unit and pricking unit.
+Horizontal motion unit will have a spatial interaction with  a vertical motion unit and pricking unit.Because they all are arranged spatially in one plane of wood .
 
 
 |pricking unit| | | | 
@@ -121,11 +121,11 @@ Horizontal motion unit will have a spatial interaction with  a vertical motion u
 
 Explanation:
 
-There will be spatial interaction and interaction of energy  with printing unit as motors has move.
+Pricking unit will have spatial interaction with Vertical motion unit and Horizontal motion unit because they all are arranged or connected spatially.It also have Material interaction with Paper motion unit because to make dots on the paper.
 
 
 
-|Paper motion unit| | | | 
+| Paper motion unit| | | | 
 |------|-------|------|-----|
 ||Vertical motion unit |Horizontal motion unit|pricking unit|
 |Energy Interaction|0|0|0|
@@ -134,10 +134,24 @@ There will be spatial interaction and interaction of energy  with printing unit 
 |Spatial Interaction|0|0|1|
 
 Explanation:
-
-There will be a interaction of braille paper with Input as to be accepting unit which has to be printed.
-
+Paper motion unit will have Material Interaction and Spatial Interaction with pricking unit because as the paper moves there will be a interaction between the paper and pin(solid).  
 
 
+Components hirerachy :
+|-|-|
+|Vertical motion unit|1. Two stepper motors.|
+|                    |2. Belt.|
+|                    |3. Wheel.|
+|                    |  4. Rods.|
 
+|Horizontal motion unit|1. Stepper motor.|
+|                        |2.Wheel.|
+ |                     | 3. Belt.|
+                    
+|Pricking unit|1. Two springs.|
+|              | 2. Dc motor.|
+ |             | 3.Pin| 
 
+|Paper motion unit|1. Roller.|
+|                   |2.Braille paper.
+|                  | 3.Stepper motor.| 
