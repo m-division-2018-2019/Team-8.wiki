@@ -138,20 +138,20 @@ Paper motion unit will have Material Interaction and Spatial Interaction with pr
 
 
 Components hirerachy :
-|-|-|
+|-----|-----|
 |Vertical motion unit|1. Two stepper motors.|
-|                    |2. Belt.|
-|                    |3. Wheel.|
-|                    |  4. Rods.|
+||2. Belt.|
+||3. Wheel.|
+||  4. Rods.|
 
 |Horizontal motion unit|1. Stepper motor.|
-|                        |2.Wheel.|
- |                     | 3. Belt.|
+||2.Wheel.|
+|| 3. Belt.|
                     
 |Pricking unit|1. Two springs.|
-|              | 2. Dc motor.|
- |             | 3.Pin| 
+|| 2. Dc motor.|
+|| 3.Pin| 
 
 |Paper motion unit|1. Roller.|
-|                   |2.Braille paper.
-|                  | 3.Stepper motor.| 
+||2.Braille paper.
+|| 3.Stepper motor.| 
