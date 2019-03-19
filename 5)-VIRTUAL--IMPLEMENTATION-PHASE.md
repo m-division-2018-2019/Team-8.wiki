@@ -14,5 +14,8 @@
 |11|Braille paper|Paper|1.44 mm|1|  |
 |12|Cardboard|Wood|500 mm|1|--  |
 
+
+
+
 ###CIRCUIT DIAGRAM
  ![Screenshot (7)](https://user-images.githubusercontent.com/47137650/54590019-2e39fc00-4a4d-11e9-9570-9611a9dbf4a9.png)
