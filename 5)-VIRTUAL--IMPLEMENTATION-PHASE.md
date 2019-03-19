@@ -13,3 +13,6 @@
 |10|Small box|iron|6 mm|1|Welding|
 |11|Braille paper|Paper|1.44 mm|1|  |
 |12|Cardboard|Wood|5 mm|1|--  |
+
+###CIRCUIT DIAGRAM
+ 
