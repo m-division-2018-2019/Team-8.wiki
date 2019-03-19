@@ -1,7 +1,7 @@
 ## Bill of Materials
 |sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |----|------|-----|------|----|-----|
-|1|Dc motor|--|12 v,60 Rpm, diameter-36 mm|6|--|
+|1|Stepper motor|--|12 v, Rpm, diameter-36 mm|6|--|
 |2|Stands|iron or any alloy|100 mm-110 mm|4|welding|
 |3|roller|iron or any alloy| 40 mm diameter,with 70 mm, length 100 mm  |1|Welding|
 |4|Supportive wheels|Rubber or any other alloy|diameter-25 mm|3| Screwing |
