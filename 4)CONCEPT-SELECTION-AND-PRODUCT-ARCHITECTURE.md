@@ -6,7 +6,7 @@
 ### 4)Automation/Manual mode
 
 ##  Weightages for the stated objectives
-|Objectives|Weightage|## 
+|Objectives|Weightage|
 |-----|----|
 |Unambiguity| 10   |
 |Battery Life|  8  |
