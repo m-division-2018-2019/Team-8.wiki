@@ -1,3 +1,5 @@
+## CIRCUIT OF SUBSYSTEM 1
+
 ## Bill of Materials
 |sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |----|------|-----|------|----|-----|
@@ -9,7 +11,4 @@
 |14|Cardboard|Wood|500 mm|1|--  |
 
 
-
-
-## CIRCUIT DIAGRAM
- ![Screenshot (7)](https://user-images.githubusercontent.com/47137650/54590019-2e39fc00-4a4d-11e9-9570-9611a9dbf4a9.png)
+ 
