@@ -10,6 +10,9 @@
 
 ![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(14).png)
 
+## Flow chart of each subsystem
+# Flow chart of subsystem 1
+
 ## Bill of Materials
 |sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |----|------|-----|------|----|-----|
