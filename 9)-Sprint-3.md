@@ -10,3 +10,14 @@
 
 ### Interaction aspects:
 
+|pricking unit| | | | 
+|------|-------|------|-----|
+||Vertical motion unit|Horizontal motion unit|Paper motion unit|
+|Energy Interaction|0|0|0|
+|Data Interaction|0|0|0|
+|Material Interaction|0|0|1|
+|Spatial Interaction|1|1|0|
+
+Explanation:
+
+Pricking unit will have spatial interaction with Vertical motion unit and Horizontal motion unit because they all are arranged or connected spatially.It also have Material interaction with Paper motion unit because to make dots on the paper.
