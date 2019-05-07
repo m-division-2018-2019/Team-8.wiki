@@ -42,9 +42,12 @@
 |1|Stepper motor|iron or alloy|12 v, Rpm, diameter-36 mm|1|--|
 |2|Stud|aluminium|30cm,6mm diameter|1|drilling|
 |3|pencils|wood|33cm,8mm diameter|2|--|
-|4|Stud|aluminium|30cm,6mm diameter|1|drilling|
+|4|acrylic sheets|acrile|3mm thickness,250*50,40*50|3|clamping|
 |5|L clamps|
-
+|Subsystem 3|
+|1|DC Motor|iron or alloy|12 v, 60 rpm, diameter-36 mm|2|--|
+|2|Bolt|iron|M4,|1|Taper turning|
+|3|plank|wood|2mm thickness,80*80mm|1|
 
 
  
