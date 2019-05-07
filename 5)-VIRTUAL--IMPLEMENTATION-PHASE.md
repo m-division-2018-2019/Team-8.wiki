@@ -21,6 +21,10 @@
 # Flow chart of subsystem 3
 
 ![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(24).png)
+
+## Three model of each subsystem
+### 
+
 # Bill of Materials
 |sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |----|------|-----|------|----|-----|
