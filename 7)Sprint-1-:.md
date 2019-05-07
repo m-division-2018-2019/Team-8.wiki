@@ -12,7 +12,7 @@
 
 |Vertical motion unit | | | | 
 |------|-------|------|-----|
-| |Horizontal motion unit|pricking unit|Paper motion unit|
+| |Horizontal motion unit|pricking unit|vertical motion unit|
 |Energy Interaction|0|0|0|
 |Data Interaction|0|0|0|
 |Material Interaction|0|0|0|
