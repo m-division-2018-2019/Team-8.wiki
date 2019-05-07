@@ -17,3 +17,4 @@
 |5|L clamps|
 |6|Bolt|iron|M4,|1|Taper turning|
 |7|plank|wood|2mm thickness,80*80mm|1|
+|8|Stepper motor|iron or alloy|12 v, Rpm, diameter-36 mm|1|--|
