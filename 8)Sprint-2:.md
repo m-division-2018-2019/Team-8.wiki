@@ -13,7 +13,7 @@
 
 |Horizontal motion unit| | | | 
 |------|-------|------|-----|
-| |Vertical motion unit|pricking unit|vertical motion unit|
+| |Vertical motion unit|pricking unit|horizontal motion unit|
 |Energy Interaction|0|0|0|
 |Data Interaction|0|0|0|
 |Material Interaction|0|0|0|
