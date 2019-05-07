@@ -24,7 +24,7 @@
 
 ## Three Dimensional model of each subsystem
 ### Subsystem 1
-
+![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(30).png)
 ### Subsystem 2
 ![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(28).png)
 ### Subsystem 3
