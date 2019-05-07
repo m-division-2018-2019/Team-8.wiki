@@ -23,11 +23,11 @@
 ![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(24).png)
 
 ## Three Dimensional model of each subsystem
-### Subsystem 1
+### Subsystem 1: Vertical unit
 ![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(30).png)
-### Subsystem 2
+### Subsystem 2: Horizontal unit
 ![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(28).png)
-### Subsystem 3
+### Subsystem 3: Pricking unit
 ![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(29).png)
 # Bill of Materials
 |sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
