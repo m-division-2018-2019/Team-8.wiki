@@ -6,3 +6,5 @@
 
 ### Flow chart
 ![](https://github.com/m-division-2018-2019/Team-8/blob/master/Screenshot%20(37).png)
+
+### Bill of materials
