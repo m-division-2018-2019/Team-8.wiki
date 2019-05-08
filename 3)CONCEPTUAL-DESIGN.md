@@ -8,7 +8,7 @@ The machine should be movable to print the sentence in one line,it must sense th
 |1.|Electricity|Braille|
 |2.|Text|Sense notification|
 |3.|code|Transliteration|
-|4.|sensor|completion notification|
+
 
 # Black box representation
 
@@ -30,8 +30,8 @@ The machine should be movable to print the sentence in one line,it must sense th
 |1.|power supply|Ac supply|solar power|Battery source|
 |2.|Accepting the input|normal text|ascii value of braille|microphone|
 |3.|Conversion|Binary code|Sound hypothesis|Transistors,Relays,registers|
-|4.|Embossment of braille| End effector(solenoid)|Movable conveyor belt|roller mechanism|
-|5.|Notification|paper sense using sensors|completion sense|buzzers to notify|
+|4.|Embossment of braille| End effector(solenoid)|Movable conveyor belt|X-Y motion and motors|
+
 # DESIGNS
 ## Design 1
 ![github1](https://user-images.githubusercontent.com/47137799/53145103-f3b37f80-35c4-11e9-8f74-c12f39cab901.png)
